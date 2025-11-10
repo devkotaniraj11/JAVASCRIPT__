@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffeeee</title>
+
+
+    <style>
+        .button {
+          border: none;
+          color: white;
+          padding: 15px 32px;
+          text-align: center;
+          text-decoration: none;
+          display: inline-block;
+          font-size: 16px;
+          margin: 4px 2px;
+          cursor: pointer;
+          transition: 0.3s;
+        }
+        .button2 {
+          border: none;
+          color: white;
+          padding: 15px 32px;
+          text-align: center;
+          text-decoration: none;
+          display: inline-block;
+          font-size: 16px;
+          margin: 4px 2px;
+          cursor: pointer;
+          transition: 0.3s;
+        }
+        
+        .button {background-color: #04AA6D;} /* Green */
+        .button2 {background-color: #008CBA;} /* Blue */
+    </style>
+</head>
+<body>
+    <header></header>
+    
+    <main>
+        <div class="id_1">
+            <button class="button" onclick="updateButton(this, 'text', 5+6)">ID_1</button>
+        </div>
+
+        <div class="id_2">
+            <button class="button2" onclick="updateButton(this, 'text', 5)">ID_2</button>
+        </div>
+
+        <div class="id_3">
+            <button class="button" onclick="updateButton(this, 'color', 'green')">ID_3</button>
+        </div>
+
+        <div class="id_4">
+            <button class="button2" onclick="updateButton(this, 'color', 'purple')">ID_4</button>
+        </div>
+
+        <div class="id_5">
+            <button class="button" onclick="updateButton(this, 'color', 'black')">ID_5</button>
+        </div>
+    </main>
+
+    <script>
+        // Single function to handle both text and color changes
+        function updateButton(element, type, value) {
+            if(type === 'text') {
+                element.textContent = value; // change button text
+            } else if(type === 'color') {
+                element.style.color = value; // change text color
+            }
+        }
+    </script>
+
+</body>
+</html>
